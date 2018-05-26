@@ -6,7 +6,7 @@
    ```
    Rhel/Centos
    ```shell
-      :~$ yum install ./scalix-autodiscover_xxxx.deb
+      :~$ yum install ./scalix-autodiscover_xxxx.rpm
    ```
 3. Edit /etc/opt/scalix-autodiscover/autodiscover.ini and set desired settings
 4. Add to some  VirtualHost section (can be default) following line
