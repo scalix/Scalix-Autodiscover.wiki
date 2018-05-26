@@ -1,4 +1,4 @@
-1. Download latest scalix-autodiscover_xxxx package for your system. Please contact to support to get those links
+1. Download latest scalix-autodiscover_xxxx package for your system. Please contact to support to get a copy of latest packages
 2. Install downloaded package
    Debian/Ubuntu
    ```shell
