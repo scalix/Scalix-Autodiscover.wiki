@@ -11,3 +11,7 @@ By default order how client will try to get settings is following
 3. HTPP OPTION https://autodiscover.site.com/Autodiscover/Autodiscover.xml
 4. HTPP POST https://autodiscover.site.com/Autodiscover/Autodiscover.xml
 5. after all attemps can be performed  DNS SRV lookup to autodiscover.tcp.site.com that will reply to "mail.site.com"
+
+[Manual-Installation](../Manual-Installation)
+
+[Installing-with-system-package-manager](../Installing-with-system-package-manager)
