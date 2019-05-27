@@ -8,7 +8,13 @@
    ```shell
       :~$ yum install ./scalix-autodiscover_xxxx.rpm
    ```
-3. Edit /etc/opt/scalix-autodiscover/autodiscover.ini and set desired settings
+3. Create config for host
+   ```shell
+   :~$ cp /etc/opt/scalix-autodiscover/autodiscover.ini /etc/opt/scalix-autodiscover/DOMAIN.TLD.autodiscover.ini
+   ```
+   Please replace ``DOMAIN.TLD`` with your domain. Scalix AutoDiscovery tool will try to use ``DOMAIN.TLD.autodiscover.ini`` file if its exists otherwise it will use ``autodiscover.ini``
+4. Edit ``/etc/opt/scalix-autodiscover/DOMAIN.TLD.autodiscover.ini`` to set desired settings
+
 4. Add to some  VirtualHost section (can be default) following line
    ```plain
     Include /opt/scalix-autodiscover/cgi/httpd_vhost.conf
